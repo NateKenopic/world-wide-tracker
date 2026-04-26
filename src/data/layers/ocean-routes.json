@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ocean-indian-1",
+        "name": "Indian Ocean Freight Lane"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [55.2708, 25.2048],
+          [72.8777, 19.076],
+          [103.8198, 1.3521]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ocean-southatlantic-1",
+        "name": "South Atlantic Patrol Route"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-46.6333, -23.5505],
+          [-5.8037, 35.7595],
+          [18.4241, -33.9249]
+        ]
+      }
+    }
+  ]
+}

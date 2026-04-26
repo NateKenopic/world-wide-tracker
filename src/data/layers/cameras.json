@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cam-nyc-001",
+    "name": "Manhattan Traffic Cam",
+    "country": "United States",
+    "region": "New York City",
+    "status": "active",
+    "coordinates": [-73.9857, 40.7484],
+    "feedLabel": "NYC Demo Feed",
+    "notes": "Monitors Midtown traffic flow."
+  },
+  {
+    "id": "cam-lon-002",
+    "name": "Thames Riverside Cam",
+    "country": "United Kingdom",
+    "region": "London",
+    "status": "active",
+    "coordinates": [-0.1278, 51.5074],
+    "feedLabel": "London Demo Feed",
+    "notes": "Observes riverside transport corridor."
+  },
+  {
+    "id": "cam-tok-003",
+    "name": "Shibuya Crossing Cam",
+    "country": "Japan",
+    "region": "Tokyo",
+    "status": "maintenance",
+    "coordinates": [139.7016, 35.6595],
+    "feedLabel": "Tokyo Demo Feed",
+    "notes": "High-density pedestrian intersection."
+  }
+]

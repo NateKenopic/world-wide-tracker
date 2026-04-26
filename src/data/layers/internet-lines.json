@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "net-transatlantic-1",
+        "name": "Transatlantic Backbone"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-71.0589, 42.3601],
+          [-9.1393, 38.7223],
+          [4.9041, 52.3676]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "net-asia-1",
+        "name": "Asia Pacific Backbone"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [103.8198, 1.3521],
+          [120.9842, 14.5995],
+          [151.2093, -33.8688]
+        ]
+      }
+    }
+  ]
+}

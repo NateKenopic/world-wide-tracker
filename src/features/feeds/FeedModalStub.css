@@ -1,0 +1,80 @@
+.feed-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  z-index: 1000;
+}
+
+.feed-modal {
+  width: min(980px, 95vw);
+  max-height: 90vh;
+  overflow: auto;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.feed-modal h2 {
+  margin-top: 0;
+}
+
+.feed-modal button {
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 0.5rem 0.85rem;
+  cursor: pointer;
+}
+
+.feed-modal__player-wrap {
+  margin-top: 0.6rem;
+}
+
+.feed-modal__video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 8px;
+  border: 1px solid #334155;
+}
+
+.feed-modal__frame {
+  width: 100%;
+  height: min(68vh, 680px);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #000;
+}
+
+.feed-modal__message {
+  margin: 0.5rem 0 0;
+  color: #cbd5e1;
+}
+
+.feed-modal__error {
+  margin: 0.45rem 0 0;
+  color: #fca5a5;
+  font-size: 0.85rem;
+}
+
+.feed-modal__actions {
+  margin-top: 0.75rem;
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.feed-modal__link {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.feed-modal__link:hover {
+  text-decoration: underline;
+}

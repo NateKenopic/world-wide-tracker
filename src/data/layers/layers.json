@@ -1,0 +1,40 @@
+[
+  {
+    "id": "camera-layer",
+    "name": "Security Cameras",
+    "visible": false,
+    "type": "markers",
+    "source": "cameras"
+  },
+  {
+    "id": "user-markers-layer",
+    "name": "Show Markers",
+    "visible": true,
+    "type": "markers",
+    "source": "userMarkers"
+  },
+  {
+    "id": "shipping-routes-layer",
+    "name": "Shipping Routes",
+    "visible": false,
+    "type": "line",
+    "source": "shippingRoutes",
+    "color": "#22d3ee"
+  },
+  {
+    "id": "internet-lines-layer",
+    "name": "Internet Lines",
+    "visible": false,
+    "type": "line",
+    "source": "internetLines",
+    "color": "#a78bfa"
+  },
+  {
+    "id": "ocean-routes-layer",
+    "name": "Ocean Routes",
+    "visible": false,
+    "type": "line",
+    "source": "oceanRoutes",
+    "color": "#34d399"
+  }
+]

@@ -1,0 +1,215 @@
+.map-view {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  position: relative;
+}
+
+.map-view__street-view {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 30;
+  max-width: 360px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 0.6rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.map-view__street-view-toggle {
+  justify-self: start;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.map-view__street-view-toggle--active {
+  background: #0ea5e9;
+  border-color: transparent;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.map-view__street-view-text {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.map-view__street-view-text--muted {
+  color: #94a3b8;
+}
+
+.street-view-marker {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #0f172a;
+  border-radius: 999px;
+  background: #facc15;
+  color: #111827;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  line-height: 1;
+  cursor: grab;
+  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.35);
+}
+
+.street-view-marker:active {
+  cursor: grabbing;
+}
+
+.map-view .maplibregl-canvas {
+  outline: none;
+}
+
+.camera-marker {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  border: 2px solid #f8fafc;
+  background: #ef4444;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35);
+}
+
+.user-map-marker {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  border: 2px solid #f8fafc;
+  background: #f59e0b;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35);
+}
+
+.camera-popup {
+  color: #0f172a;
+}
+
+.camera-popup__title {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.camera-popup__line {
+  margin: 0.25rem 0;
+  font-size: 0.85rem;
+}
+
+.camera-popup__button {
+  margin-top: 0.5rem;
+  border: 1px solid #0f172a;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+}
+
+.user-marker-popup {
+  color: #0f172a;
+}
+
+.user-marker-popup__title {
+  margin: 0 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.user-marker-popup__coords {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #334155;
+}
+
+.user-marker-popup__actions {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.user-marker-popup__button {
+  border: 1px solid #1e293b;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+}
+
+.user-marker-popup__button--danger {
+  border-color: #b91c1c;
+  background: #ef4444;
+}
+
+.map-view__marker-form {
+  position: absolute;
+  top: 124px;
+  left: 16px;
+  z-index: 25;
+  min-width: 260px;
+  background: rgba(15, 23, 42, 0.96);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 0.75rem;
+  color: #e2e8f0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.map-view__marker-label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+}
+
+.map-view__marker-input {
+  border: 1px solid #334155;
+  background: #111827;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 0.45rem 0.55rem;
+}
+
+.map-view__marker-coords {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+.map-view__marker-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.45rem;
+}
+
+.map-view__marker-cancel,
+.map-view__marker-save {
+  border-radius: 6px;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.map-view__marker-cancel {
+  border: 1px solid #334155;
+  background: transparent;
+  color: #cbd5e1;
+}
+
+.map-view__marker-save {
+  border: 1px solid transparent;
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+}
